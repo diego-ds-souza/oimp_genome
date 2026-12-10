@@ -2,7 +2,7 @@
 
 This repository holds the scripts used in **"Chromosome-scale genome of a twig-girdler longhorn beetle
 reveals clustered genomic organization of herbivory-linked functions"**
-(Souza et al., *BMC Genomics*, under review).
+(Souza et al., 2026; BMC Genomics; https://doi.org/10.1186/s12864-026-13473-5).
 
 ## Repository
 
@@ -90,6 +90,6 @@ The sections are meant to be run in order.
 
 ## Citation
 
-> Souza DS, et al. Chromosome-scale genome of a twig-girdler
-> longhorn beetle reveals clustered genomic organization of herbivory-linked
-> functions. *BMC Genomics*. 2026 (under review).
+> Souza, D.d.S., Sepúlveda, T.A., French, R.L.K. et al. Chromosome-scale genome of a twig-girdler longhorn beetle
+> reveals clustered genomic organization of herbivory-linked functions.
+> BMC Genomics 27, 983 (2026). https://doi.org/10.1186/s12864-026-13473-5
